@@ -1,0 +1,3426 @@
+{
+  "site": "https://desainbangunan.co.id",
+  "generated": "2026-12-10",
+  "urls": [
+    {
+      "url": "/apartemen/",
+      "score": 90
+    },
+    {
+      "url": "/bangunan/",
+      "score": 82
+    },
+    {
+      "url": "/blog/",
+      "score": 87
+    },
+    {
+      "url": "/cafe/",
+      "score": 90
+    },
+    {
+      "url": "/eksterior-ambon/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-balikpapan/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-banda-aceh/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-bandar-lampung/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-bandung/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-banjar/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-banjarbaru/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-banjarmasin/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-batam/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-batang/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-batu/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-bau-bau/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-bekasi/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-bengkulu/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-bima/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-binjai/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-bitung/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-blitar/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-blora/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-bogor/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-bojonegoro/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-bontang/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-boyolali/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-brebes/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-bukit-tinggi/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-cilacap/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-cilegon/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-cimahi/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-cirebon/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-denpasar/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-depok/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-dumai/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-gorontalo/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-gresik/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-jakarta-barat/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-jakarta-pusat/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-jakarta-selatan/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-jakarta-timur/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-jakarta-utara/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-jambi/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-jayapura/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-jepara/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-kediri/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-kepulauan-seribu/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-kudus/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-kupang/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-lamongan/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-langsa/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-lhokseumawe/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-lubuklinggau/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-lumajang/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-madiun/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-magelang/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-magetan/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-makassar/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-malang/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-manado/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-mataram/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-medan/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-metro/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-mojokerto/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-nganjuk/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-ngawi/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-pacitan/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-padang-sidempuan/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-padang/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-palangkaraya/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-palembang/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-palopo/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-palu/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-pangkalpinang/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-parepare/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-pasuruan/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-pati/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-pekalongan/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-pekanbaru/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-pematangsiantar/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-pontianak/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-prabumulih/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-probolinggo/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-salatiga/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-samarinda/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-semarang/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-serang/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-sidoarjo/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-singkawang/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-solo/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-sorong/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-sukabumi/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-surabaya/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-surakarta/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-tangerang-selatan/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-tangerang/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-tanjungbalai/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-tanjungpinang/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-tarakan/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-tasikmalaya/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-tebingtinggi/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-tegal/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-ternate/",
+      "score": 81
+    },
+    {
+      "url": "/eksterior-tuban/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior-yogyakarta/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior/basement/",
+      "score": 87
+    },
+    {
+      "url": "/eksterior/",
+      "score": 82
+    },
+    {
+      "url": "/eksterior/rooftop/",
+      "score": 87
+    },
+    {
+      "url": "/food-court/",
+      "score": 90
+    },
+    {
+      "url": "/furnitur/",
+      "score": 82
+    },
+    {
+      "url": "/furnitur/kitchen-set/",
+      "score": 90
+    },
+    {
+      "url": "/furnitur/lampu/",
+      "score": 90
+    },
+    {
+      "url": "/furnitur/lemari/",
+      "score": 90
+    },
+    {
+      "url": "/furnitur/meja/",
+      "score": 90
+    },
+    {
+      "url": "/furnitur/sofa/",
+      "score": 90
+    },
+    {
+      "url": "/furniture-ambon/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-balikpapan/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-banda-aceh/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-bandar-lampung/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-bandung/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-banjar/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-banjarbaru/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-banjarmasin/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-batam/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-batang/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-batu/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-bau-bau/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-bekasi/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-bengkulu/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-bima/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-binjai/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-bitung/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-blitar/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-blora/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-bogor/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-bojonegoro/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-bontang/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-boyolali/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-brebes/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-bukit-tinggi/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-cilacap/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-cilegon/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-cimahi/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-cirebon/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-denpasar/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-depok/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-dumai/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-gorontalo/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-gresik/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-jakarta-barat/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-jakarta-pusat/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-jakarta-selatan/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-jakarta-timur/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-jakarta-utara/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-jambi/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-jayapura/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-jepara/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-kediri/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-kepulauan-seribu/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-kudus/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-kupang/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-lamongan/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-langsa/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-lhokseumawe/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-lubuklinggau/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-lumajang/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-madiun/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-magelang/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-magetan/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-makassar/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-malang/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-manado/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-mataram/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-medan/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-metro/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-mojokerto/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-nganjuk/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-ngawi/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-pacitan/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-padang-sidempuan/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-padang/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-palangkaraya/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-palembang/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-palopo/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-palu/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-pangkalpinang/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-parepare/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-pasuruan/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-pati/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-pekalongan/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-pekanbaru/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-pematangsiantar/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-pontianak/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-prabumulih/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-probolinggo/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-salatiga/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-samarinda/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-semarang/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-serang/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-sidoarjo/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-singkawang/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-solo/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-sorong/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-sukabumi/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-surabaya/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-surakarta/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-tangerang-selatan/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-tangerang/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-tanjungbalai/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-tanjungpinang/",
+      "score": 87
+    },
+    {
+      "url": "/furniture-tarakan/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-tasikmalaya/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-tebingtinggi/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-tegal/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-ternate/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-tuban/",
+      "score": 81
+    },
+    {
+      "url": "/furniture-yogyakarta/",
+      "score": 87
+    },
+    {
+      "url": "/garasi/",
+      "score": 87
+    },
+    {
+      "url": "/halaman-belakang/",
+      "score": 87
+    },
+    {
+      "url": "/halaman-depan/",
+      "score": 87
+    },
+    {
+      "url": "/hotel/",
+      "score": 90
+    },
+    {
+      "url": "/",
+      "score": 90
+    },
+    {
+      "url": "/interior-ambon-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-ambon/",
+      "score": 83
+    },
+    {
+      "url": "/interior-balikpapan-2/",
+      "score": 87
+    },
+    {
+      "url": "/interior-balikpapan/",
+      "score": 90
+    },
+    {
+      "url": "/interior-banda-aceh-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-banda-aceh/",
+      "score": 83
+    },
+    {
+      "url": "/interior-bandar-lampung-2/",
+      "score": 87
+    },
+    {
+      "url": "/interior-bandar-lampung/",
+      "score": 87
+    },
+    {
+      "url": "/interior-bandung-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-bandung/",
+      "score": 90
+    },
+    {
+      "url": "/interior-banjar-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-banjar/",
+      "score": 83
+    },
+    {
+      "url": "/interior-banjarbaru-2/",
+      "score": 87
+    },
+    {
+      "url": "/interior-banjarbaru/",
+      "score": 83
+    },
+    {
+      "url": "/interior-banjarmasin-2/",
+      "score": 87
+    },
+    {
+      "url": "/interior-banjarmasin/",
+      "score": 83
+    },
+    {
+      "url": "/interior-batam-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-batam/",
+      "score": 90
+    },
+    {
+      "url": "/interior-batang-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-batang/",
+      "score": 83
+    },
+    {
+      "url": "/interior-batu-2/",
+      "score": 87
+    },
+    {
+      "url": "/interior-batu/",
+      "score": 83
+    },
+    {
+      "url": "/interior-bau-bau-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-bau-bau/",
+      "score": 90
+    },
+    {
+      "url": "/interior-bekasi-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-bekasi/",
+      "score": 90
+    },
+    {
+      "url": "/interior-bengkulu-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-bengkulu/",
+      "score": 83
+    },
+    {
+      "url": "/interior-bima-2/",
+      "score": 87
+    },
+    {
+      "url": "/interior-bima/",
+      "score": 90
+    },
+    {
+      "url": "/interior-binjai-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-binjai/",
+      "score": 90
+    },
+    {
+      "url": "/interior-bitung-2/",
+      "score": 87
+    },
+    {
+      "url": "/interior-bitung/",
+      "score": 83
+    },
+    {
+      "url": "/interior-blitar-2/",
+      "score": 87
+    },
+    {
+      "url": "/interior-blitar/",
+      "score": 83
+    },
+    {
+      "url": "/interior-blora-2/",
+      "score": 87
+    },
+    {
+      "url": "/interior-blora/",
+      "score": 90
+    },
+    {
+      "url": "/interior-bogor-2/",
+      "score": 87
+    },
+    {
+      "url": "/interior-bogor/",
+      "score": 90
+    },
+    {
+      "url": "/interior-bojonegoro-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-bojonegoro/",
+      "score": 90
+    },
+    {
+      "url": "/interior-bontang-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-bontang/",
+      "score": 83
+    },
+    {
+      "url": "/interior-boyolali-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-boyolali/",
+      "score": 90
+    },
+    {
+      "url": "/interior-brebes-2/",
+      "score": 87
+    },
+    {
+      "url": "/interior-brebes/",
+      "score": 83
+    },
+    {
+      "url": "/interior-bukit-tinggi-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-bukit-tinggi/",
+      "score": 87
+    },
+    {
+      "url": "/interior-cilacap-2/",
+      "score": 87
+    },
+    {
+      "url": "/interior-cilacap/",
+      "score": 90
+    },
+    {
+      "url": "/interior-cilegon-2/",
+      "score": 87
+    },
+    {
+      "url": "/interior-cilegon/",
+      "score": 83
+    },
+    {
+      "url": "/interior-cimahi-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-cimahi/",
+      "score": 83
+    },
+    {
+      "url": "/interior-cirebon-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-cirebon/",
+      "score": 90
+    },
+    {
+      "url": "/interior-denpasar-2/",
+      "score": 87
+    },
+    {
+      "url": "/interior-denpasar/",
+      "score": 90
+    },
+    {
+      "url": "/interior-depok-2/",
+      "score": 87
+    },
+    {
+      "url": "/interior-depok/",
+      "score": 90
+    },
+    {
+      "url": "/interior-dumai-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-dumai/",
+      "score": 83
+    },
+    {
+      "url": "/interior-gorontalo-2/",
+      "score": 87
+    },
+    {
+      "url": "/interior-gorontalo/",
+      "score": 83
+    },
+    {
+      "url": "/interior-gresik-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-gresik/",
+      "score": 83
+    },
+    {
+      "url": "/interior-jakarta-barat-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-jakarta-barat/",
+      "score": 87
+    },
+    {
+      "url": "/interior-jakarta-pusat-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-jakarta-pusat/",
+      "score": 87
+    },
+    {
+      "url": "/interior-jakarta-selatan-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-jakarta-selatan/",
+      "score": 87
+    },
+    {
+      "url": "/interior-jakarta-timur-2/",
+      "score": 87
+    },
+    {
+      "url": "/interior-jakarta-timur/",
+      "score": 87
+    },
+    {
+      "url": "/interior-jakarta-utara-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-jakarta-utara/",
+      "score": 87
+    },
+    {
+      "url": "/interior-jambi-2/",
+      "score": 87
+    },
+    {
+      "url": "/interior-jambi/",
+      "score": 90
+    },
+    {
+      "url": "/interior-jayapura-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-jayapura/",
+      "score": 83
+    },
+    {
+      "url": "/interior-jepara-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-jepara/",
+      "score": 90
+    },
+    {
+      "url": "/interior-kediri-2/",
+      "score": 87
+    },
+    {
+      "url": "/interior-kediri/",
+      "score": 90
+    },
+    {
+      "url": "/interior-kepulauan-seribu-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-kepulauan-seribu/",
+      "score": 87
+    },
+    {
+      "url": "/interior-kudus-2/",
+      "score": 87
+    },
+    {
+      "url": "/interior-kudus/",
+      "score": 90
+    },
+    {
+      "url": "/interior-kupang-2/",
+      "score": 87
+    },
+    {
+      "url": "/interior-kupang/",
+      "score": 83
+    },
+    {
+      "url": "/interior-lamongan-2/",
+      "score": 87
+    },
+    {
+      "url": "/interior-lamongan/",
+      "score": 83
+    },
+    {
+      "url": "/interior-langsa-2/",
+      "score": 87
+    },
+    {
+      "url": "/interior-langsa/",
+      "score": 90
+    },
+    {
+      "url": "/interior-lhokseumawe-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-lhokseumawe/",
+      "score": 83
+    },
+    {
+      "url": "/interior-lubuklinggau-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-lubuklinggau/",
+      "score": 81
+    },
+    {
+      "url": "/interior-lumajang-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-lumajang/",
+      "score": 83
+    },
+    {
+      "url": "/interior-madiun-2/",
+      "score": 87
+    },
+    {
+      "url": "/interior-madiun/",
+      "score": 90
+    },
+    {
+      "url": "/interior-magelang-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-magelang/",
+      "score": 90
+    },
+    {
+      "url": "/interior-magetan-2/",
+      "score": 87
+    },
+    {
+      "url": "/interior-magetan/",
+      "score": 90
+    },
+    {
+      "url": "/interior-makassar-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-makassar/",
+      "score": 90
+    },
+    {
+      "url": "/interior-malang-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-malang/",
+      "score": 90
+    },
+    {
+      "url": "/interior-manado-2/",
+      "score": 87
+    },
+    {
+      "url": "/interior-manado/",
+      "score": 90
+    },
+    {
+      "url": "/interior-mataram-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-mataram/",
+      "score": 90
+    },
+    {
+      "url": "/interior-medan-2/",
+      "score": 87
+    },
+    {
+      "url": "/interior-medan/",
+      "score": 90
+    },
+    {
+      "url": "/interior-metro-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-metro/",
+      "score": 90
+    },
+    {
+      "url": "/interior-mojokerto-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-mojokerto/",
+      "score": 83
+    },
+    {
+      "url": "/interior-nganjuk-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-nganjuk/",
+      "score": 90
+    },
+    {
+      "url": "/interior-ngawi-2/",
+      "score": 87
+    },
+    {
+      "url": "/interior-ngawi/",
+      "score": 83
+    },
+    {
+      "url": "/interior-pacitan-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-pacitan/",
+      "score": 90
+    },
+    {
+      "url": "/interior-padang-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-padang-sidempuan-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-padang-sidempuan/",
+      "score": 81
+    },
+    {
+      "url": "/interior-padang/",
+      "score": 90
+    },
+    {
+      "url": "/interior-palangkaraya-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-palangkaraya/",
+      "score": 87
+    },
+    {
+      "url": "/interior-palembang-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-palembang/",
+      "score": 90
+    },
+    {
+      "url": "/interior-palopo-2/",
+      "score": 87
+    },
+    {
+      "url": "/interior-palopo/",
+      "score": 83
+    },
+    {
+      "url": "/interior-palu-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-palu/",
+      "score": 90
+    },
+    {
+      "url": "/interior-pangkalpinang-2/",
+      "score": 87
+    },
+    {
+      "url": "/interior-pangkalpinang/",
+      "score": 87
+    },
+    {
+      "url": "/interior-parepare-2/",
+      "score": 87
+    },
+    {
+      "url": "/interior-parepare/",
+      "score": 90
+    },
+    {
+      "url": "/interior-pasuruan-2/",
+      "score": 87
+    },
+    {
+      "url": "/interior-pasuruan/",
+      "score": 90
+    },
+    {
+      "url": "/interior-pati-2/",
+      "score": 87
+    },
+    {
+      "url": "/interior-pati/",
+      "score": 83
+    },
+    {
+      "url": "/interior-pekalongan-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-pekalongan/",
+      "score": 83
+    },
+    {
+      "url": "/interior-pekanbaru-2/",
+      "score": 87
+    },
+    {
+      "url": "/interior-pekanbaru/",
+      "score": 90
+    },
+    {
+      "url": "/interior-pematangsiantar-2/",
+      "score": 87
+    },
+    {
+      "url": "/interior-pematangsiantar/",
+      "score": 87
+    },
+    {
+      "url": "/interior-pontianak-2/",
+      "score": 87
+    },
+    {
+      "url": "/interior-pontianak/",
+      "score": 90
+    },
+    {
+      "url": "/interior-prabumulih-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-prabumulih/",
+      "score": 83
+    },
+    {
+      "url": "/interior-probolinggo-2/",
+      "score": 87
+    },
+    {
+      "url": "/interior-probolinggo/",
+      "score": 90
+    },
+    {
+      "url": "/interior-salatiga-2/",
+      "score": 87
+    },
+    {
+      "url": "/interior-salatiga/",
+      "score": 90
+    },
+    {
+      "url": "/interior-samarinda-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-samarinda/",
+      "score": 90
+    },
+    {
+      "url": "/interior-semarang-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-semarang/",
+      "score": 90
+    },
+    {
+      "url": "/interior-serang-2/",
+      "score": 87
+    },
+    {
+      "url": "/interior-serang/",
+      "score": 90
+    },
+    {
+      "url": "/interior-sidoarjo-2/",
+      "score": 87
+    },
+    {
+      "url": "/interior-sidoarjo/",
+      "score": 90
+    },
+    {
+      "url": "/interior-singkawang-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-singkawang/",
+      "score": 83
+    },
+    {
+      "url": "/interior-solo-2/",
+      "score": 87
+    },
+    {
+      "url": "/interior-solo/",
+      "score": 90
+    },
+    {
+      "url": "/interior-sorong-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-sorong/",
+      "score": 83
+    },
+    {
+      "url": "/interior-sukabumi-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-sukabumi/",
+      "score": 83
+    },
+    {
+      "url": "/interior-surabaya-2/",
+      "score": 87
+    },
+    {
+      "url": "/interior-surabaya/",
+      "score": 90
+    },
+    {
+      "url": "/interior-surakarta-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-surakarta/",
+      "score": 90
+    },
+    {
+      "url": "/interior-tangerang-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-tangerang-selatan-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-tangerang-selatan/",
+      "score": 87
+    },
+    {
+      "url": "/interior-tangerang/",
+      "score": 90
+    },
+    {
+      "url": "/interior-tanjungbalai-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-tanjungbalai/",
+      "score": 81
+    },
+    {
+      "url": "/interior-tanjungpinang-2/",
+      "score": 87
+    },
+    {
+      "url": "/interior-tanjungpinang/",
+      "score": 81
+    },
+    {
+      "url": "/interior-tarakan-2/",
+      "score": 87
+    },
+    {
+      "url": "/interior-tarakan/",
+      "score": 90
+    },
+    {
+      "url": "/interior-tasikmalaya-2/",
+      "score": 87
+    },
+    {
+      "url": "/interior-tasikmalaya/",
+      "score": 83
+    },
+    {
+      "url": "/interior-tebingtinggi-2/",
+      "score": 87
+    },
+    {
+      "url": "/interior-tebingtinggi/",
+      "score": 81
+    },
+    {
+      "url": "/interior-tegal-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-tegal/",
+      "score": 90
+    },
+    {
+      "url": "/interior-ternate-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-ternate/",
+      "score": 90
+    },
+    {
+      "url": "/interior-tuban-2/",
+      "score": 81
+    },
+    {
+      "url": "/interior-tuban/",
+      "score": 83
+    },
+    {
+      "url": "/interior-yogyakarta-2/",
+      "score": 87
+    },
+    {
+      "url": "/interior-yogyakarta/",
+      "score": 90
+    },
+    {
+      "url": "/interior/dapur/",
+      "score": 87
+    },
+    {
+      "url": "/interior/foyer/",
+      "score": 87
+    },
+    {
+      "url": "/interior/gudang/",
+      "score": 87
+    },
+    {
+      "url": "/interior/",
+      "score": 82
+    },
+    {
+      "url": "/interior/kamar-mandi/",
+      "score": 87
+    },
+    {
+      "url": "/interior/kamar/",
+      "score": 87
+    },
+    {
+      "url": "/interior/kantor/",
+      "score": 87
+    },
+    {
+      "url": "/interior/mezzanine/",
+      "score": 87
+    },
+    {
+      "url": "/interior/ruang-keluarga/",
+      "score": 87
+    },
+    {
+      "url": "/interior/ruang-tamu/",
+      "score": 87
+    },
+    {
+      "url": "/jembatan/",
+      "score": 81
+    },
+    {
+      "url": "/kamar-ambon/",
+      "score": 83
+    },
+    {
+      "url": "/kamar-balikpapan/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-banda-aceh/",
+      "score": 83
+    },
+    {
+      "url": "/kamar-bandar-lampung/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-bandung/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-banjar/",
+      "score": 83
+    },
+    {
+      "url": "/kamar-banjarbaru/",
+      "score": 83
+    },
+    {
+      "url": "/kamar-banjarmasin/",
+      "score": 83
+    },
+    {
+      "url": "/kamar-batam/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-batang/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-batu/",
+      "score": 83
+    },
+    {
+      "url": "/kamar-bau-bau/",
+      "score": 83
+    },
+    {
+      "url": "/kamar-bekasi/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-bengkulu/",
+      "score": 83
+    },
+    {
+      "url": "/kamar-bima/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-binjai/",
+      "score": 83
+    },
+    {
+      "url": "/kamar-bitung/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-blitar/",
+      "score": 83
+    },
+    {
+      "url": "/kamar-blora/",
+      "score": 83
+    },
+    {
+      "url": "/kamar-bogor/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-bojonegoro/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-bontang/",
+      "score": 83
+    },
+    {
+      "url": "/kamar-boyolali/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-brebes/",
+      "score": 83
+    },
+    {
+      "url": "/kamar-bukit-tinggi/",
+      "score": 83
+    },
+    {
+      "url": "/kamar-cilacap/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-cilegon/",
+      "score": 83
+    },
+    {
+      "url": "/kamar-cimahi/",
+      "score": 83
+    },
+    {
+      "url": "/kamar-cirebon/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-denpasar/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-depok/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-dumai/",
+      "score": 83
+    },
+    {
+      "url": "/kamar-gorontalo/",
+      "score": 83
+    },
+    {
+      "url": "/kamar-gresik/",
+      "score": 83
+    },
+    {
+      "url": "/kamar-jakarta-barat/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-jakarta-pusat/",
+      "score": 83
+    },
+    {
+      "url": "/kamar-jakarta-selatan/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-jakarta-timur/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-jakarta-utara/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-jambi/",
+      "score": 83
+    },
+    {
+      "url": "/kamar-jayapura/",
+      "score": 83
+    },
+    {
+      "url": "/kamar-jepara/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-kediri/",
+      "score": 83
+    },
+    {
+      "url": "/kamar-kepulauan-seribu/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-kudus/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-kupang/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-lamongan/",
+      "score": 83
+    },
+    {
+      "url": "/kamar-langsa/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-lhokseumawe/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-lubuklinggau/",
+      "score": 83
+    },
+    {
+      "url": "/kamar-lumajang/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-madiun/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-magelang/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-magetan/",
+      "score": 83
+    },
+    {
+      "url": "/kamar-makassar/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-malang/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-manado/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-mataram/",
+      "score": 83
+    },
+    {
+      "url": "/kamar-medan/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-metro/",
+      "score": 83
+    },
+    {
+      "url": "/kamar-mojokerto/",
+      "score": 81
+    },
+    {
+      "url": "/kamar-nganjuk/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-ngawi/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-pacitan/",
+      "score": 83
+    },
+    {
+      "url": "/kamar-padang-sidempuan/",
+      "score": 83
+    },
+    {
+      "url": "/kamar-padang/",
+      "score": 83
+    },
+    {
+      "url": "/kamar-palangkaraya/",
+      "score": 83
+    },
+    {
+      "url": "/kamar-palembang/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-palopo/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-palu/",
+      "score": 83
+    },
+    {
+      "url": "/kamar-pangkalpinang/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-parepare/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-pasuruan/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-pati/",
+      "score": 83
+    },
+    {
+      "url": "/kamar-pekalongan/",
+      "score": 83
+    },
+    {
+      "url": "/kamar-pekanbaru/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-pematangsiantar/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-pontianak/",
+      "score": 83
+    },
+    {
+      "url": "/kamar-prabumulih/",
+      "score": 83
+    },
+    {
+      "url": "/kamar-probolinggo/",
+      "score": 83
+    },
+    {
+      "url": "/kamar-salatiga/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-samarinda/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-semarang/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-serang/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-sidoarjo/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-singkawang/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-solo/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-sorong/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-sukabumi/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-surabaya/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-surakarta/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-tangerang-selatan/",
+      "score": 87
+    },
+    {
+      "url": "/kamar-tangerang/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-tanjungbalai/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-tanjungpinang/",
+      "score": 83
+    },
+    {
+      "url": "/kamar-tarakan/",
+      "score": 83
+    },
+    {
+      "url": "/kamar-tasikmalaya/",
+      "score": 83
+    },
+    {
+      "url": "/kamar-tebingtinggi/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-tegal/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-ternate/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-tuban/",
+      "score": 90
+    },
+    {
+      "url": "/kamar-yogyakarta/",
+      "score": 90
+    },
+    {
+      "url": "/kantor-ambon/",
+      "score": 81
+    },
+    {
+      "url": "/kantor-balikpapan/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-banda-aceh/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-bandar-lampung/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-bandung/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-banjar/",
+      "score": 81
+    },
+    {
+      "url": "/kantor-banjarbaru/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-banjarmasin/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-batam/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-batang/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-batu/",
+      "score": 81
+    },
+    {
+      "url": "/kantor-bau-bau/",
+      "score": 81
+    },
+    {
+      "url": "/kantor-bekasi/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-bengkulu/",
+      "score": 81
+    },
+    {
+      "url": "/kantor-bima/",
+      "score": 81
+    },
+    {
+      "url": "/kantor-binjai/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-bitung/",
+      "score": 81
+    },
+    {
+      "url": "/kantor-blitar/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-blora/",
+      "score": 81
+    },
+    {
+      "url": "/kantor-bogor/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-bojonegoro/",
+      "score": 81
+    },
+    {
+      "url": "/kantor-bontang/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-boyolali/",
+      "score": 81
+    },
+    {
+      "url": "/kantor-brebes/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-bukit-tinggi/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-cilacap/",
+      "score": 81
+    },
+    {
+      "url": "/kantor-cilegon/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-cimahi/",
+      "score": 81
+    },
+    {
+      "url": "/kantor-cirebon/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-denpasar/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-depok/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-dumai/",
+      "score": 81
+    },
+    {
+      "url": "/kantor-gorontalo/",
+      "score": 81
+    },
+    {
+      "url": "/kantor-gresik/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-jakarta-barat/",
+      "score": 81
+    },
+    {
+      "url": "/kantor-jakarta-pusat/",
+      "score": 81
+    },
+    {
+      "url": "/kantor-jakarta-selatan/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-jakarta-timur/",
+      "score": 81
+    },
+    {
+      "url": "/kantor-jakarta-utara/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-jambi/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-jayapura/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-jepara/",
+      "score": 81
+    },
+    {
+      "url": "/kantor-kediri/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-kepulauan-seribu/",
+      "score": 81
+    },
+    {
+      "url": "/kantor-kudus/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-kupang/",
+      "score": 81
+    },
+    {
+      "url": "/kantor-lamongan/",
+      "score": 81
+    },
+    {
+      "url": "/kantor-langsa/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-lhokseumawe/",
+      "score": 81
+    },
+    {
+      "url": "/kantor-lubuklinggau/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-lumajang/",
+      "score": 81
+    },
+    {
+      "url": "/kantor-madiun/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-magelang/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-magetan/",
+      "score": 81
+    },
+    {
+      "url": "/kantor-makassar/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-malang/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-manado/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-mataram/",
+      "score": 81
+    },
+    {
+      "url": "/kantor-medan/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-metro/",
+      "score": 81
+    },
+    {
+      "url": "/kantor-mojokerto/",
+      "score": 81
+    },
+    {
+      "url": "/kantor-nganjuk/",
+      "score": 81
+    },
+    {
+      "url": "/kantor-ngawi/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-pacitan/",
+      "score": 81
+    },
+    {
+      "url": "/kantor-padang-sidempuan/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-padang/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-palangkaraya/",
+      "score": 81
+    },
+    {
+      "url": "/kantor-palembang/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-palopo/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-palu/",
+      "score": 81
+    },
+    {
+      "url": "/kantor-pangkalpinang/",
+      "score": 81
+    },
+    {
+      "url": "/kantor-parepare/",
+      "score": 81
+    },
+    {
+      "url": "/kantor-pasuruan/",
+      "score": 81
+    },
+    {
+      "url": "/kantor-pati/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-pekalongan/",
+      "score": 81
+    },
+    {
+      "url": "/kantor-pekanbaru/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-pematangsiantar/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-pontianak/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-prabumulih/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-probolinggo/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-salatiga/",
+      "score": 81
+    },
+    {
+      "url": "/kantor-samarinda/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-semarang/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-serang/",
+      "score": 81
+    },
+    {
+      "url": "/kantor-sidoarjo/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-singkawang/",
+      "score": 81
+    },
+    {
+      "url": "/kantor-solo/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-sorong/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-sukabumi/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-surabaya/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-surakarta/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-tangerang-selatan/",
+      "score": 81
+    },
+    {
+      "url": "/kantor-tangerang/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-tanjungbalai/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-tanjungpinang/",
+      "score": 81
+    },
+    {
+      "url": "/kantor-tarakan/",
+      "score": 81
+    },
+    {
+      "url": "/kantor-tasikmalaya/",
+      "score": 81
+    },
+    {
+      "url": "/kantor-tebingtinggi/",
+      "score": 81
+    },
+    {
+      "url": "/kantor-tegal/",
+      "score": 81
+    },
+    {
+      "url": "/kantor-ternate/",
+      "score": 81
+    },
+    {
+      "url": "/kantor-tuban/",
+      "score": 87
+    },
+    {
+      "url": "/kantor-yogyakarta/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-ambon/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-balikpapan/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-banda-aceh/",
+      "score": 81
+    },
+    {
+      "url": "/kitchen-set-bandar-lampung/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-bandung/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-banjar/",
+      "score": 81
+    },
+    {
+      "url": "/kitchen-set-banjarbaru/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-banjarmasin/",
+      "score": 81
+    },
+    {
+      "url": "/kitchen-set-batam/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-batang/",
+      "score": 81
+    },
+    {
+      "url": "/kitchen-set-batu/",
+      "score": 81
+    },
+    {
+      "url": "/kitchen-set-bau-bau/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-bekasi/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-bengkulu/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-bima/",
+      "score": 81
+    },
+    {
+      "url": "/kitchen-set-binjai/",
+      "score": 81
+    },
+    {
+      "url": "/kitchen-set-bitung/",
+      "score": 81
+    },
+    {
+      "url": "/kitchen-set-blitar/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-blora/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-bogor/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-bojonegoro/",
+      "score": 81
+    },
+    {
+      "url": "/kitchen-set-bontang/",
+      "score": 81
+    },
+    {
+      "url": "/kitchen-set-boyolali/",
+      "score": 81
+    },
+    {
+      "url": "/kitchen-set-brebes/",
+      "score": 81
+    },
+    {
+      "url": "/kitchen-set-bukit-tinggi/",
+      "score": 81
+    },
+    {
+      "url": "/kitchen-set-cilacap/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-cilegon/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-cimahi/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-cirebon/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-denpasar/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-depok/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-dumai/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-gorontalo/",
+      "score": 81
+    },
+    {
+      "url": "/kitchen-set-gresik/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-jakarta-barat/",
+      "score": 81
+    },
+    {
+      "url": "/kitchen-set-jakarta-pusat/",
+      "score": 81
+    },
+    {
+      "url": "/kitchen-set-jakarta-selatan/",
+      "score": 81
+    },
+    {
+      "url": "/kitchen-set-jakarta-timur/",
+      "score": 81
+    },
+    {
+      "url": "/kitchen-set-jakarta-utara/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-jambi/",
+      "score": 81
+    },
+    {
+      "url": "/kitchen-set-jayapura/",
+      "score": 81
+    },
+    {
+      "url": "/kitchen-set-jepara/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-kediri/",
+      "score": 81
+    },
+    {
+      "url": "/kitchen-set-kepulauan-seribu/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-kudus/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-kupang/",
+      "score": 81
+    },
+    {
+      "url": "/kitchen-set-lamongan/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-langsa/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-lhokseumawe/",
+      "score": 81
+    },
+    {
+      "url": "/kitchen-set-lubuklinggau/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-lumajang/",
+      "score": 81
+    },
+    {
+      "url": "/kitchen-set-madiun/",
+      "score": 81
+    },
+    {
+      "url": "/kitchen-set-magelang/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-magetan/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-makassar/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-malang/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-manado/",
+      "score": 81
+    },
+    {
+      "url": "/kitchen-set-mataram/",
+      "score": 81
+    },
+    {
+      "url": "/kitchen-set-medan/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-metro/",
+      "score": 81
+    },
+    {
+      "url": "/kitchen-set-mojokerto/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-nganjuk/",
+      "score": 81
+    },
+    {
+      "url": "/kitchen-set-ngawi/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-pacitan/",
+      "score": 81
+    },
+    {
+      "url": "/kitchen-set-padang-sidempuan/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-padang/",
+      "score": 81
+    },
+    {
+      "url": "/kitchen-set-palangkaraya/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-palembang/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-palopo/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-palu/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-pangkalpinang/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-parepare/",
+      "score": 81
+    },
+    {
+      "url": "/kitchen-set-pasuruan/",
+      "score": 81
+    },
+    {
+      "url": "/kitchen-set-pati/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-pekalongan/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-pekanbaru/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-pematangsiantar/",
+      "score": 81
+    },
+    {
+      "url": "/kitchen-set-pontianak/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-prabumulih/",
+      "score": 81
+    },
+    {
+      "url": "/kitchen-set-probolinggo/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-salatiga/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-samarinda/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-semarang/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-serang/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-sidoarjo/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-singkawang/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-solo/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-sorong/",
+      "score": 81
+    },
+    {
+      "url": "/kitchen-set-sukabumi/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-surabaya/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-surakarta/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-tangerang-selatan/",
+      "score": 81
+    },
+    {
+      "url": "/kitchen-set-tangerang/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-tanjungbalai/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-tanjungpinang/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-tarakan/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-tasikmalaya/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-tebingtinggi/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-tegal/",
+      "score": 87
+    },
+    {
+      "url": "/kitchen-set-ternate/",
+      "score": 81
+    },
+    {
+      "url": "/kitchen-set-tuban/",
+      "score": 81
+    },
+    {
+      "url": "/kitchen-set-yogyakarta/",
+      "score": 87
+    },
+    {
+      "url": "/kolam-renang/",
+      "score": 87
+    },
+    {
+      "url": "/kontak-kami/",
+      "score": 82
+    },
+    {
+      "url": "/masjid/",
+      "score": 90
+    },
+    {
+      "url": "/pagar/",
+      "score": 81
+    },
+    {
+      "url": "/privacy-policy/",
+      "score": 87
+    },
+    {
+      "url": "/rumah-ambon/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-balikpapan/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-banda-aceh/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-bandar-lampung/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-bandung/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-banjar/",
+      "score": 83
+    },
+    {
+      "url": "/rumah-banjarbaru/",
+      "score": 83
+    },
+    {
+      "url": "/rumah-banjarmasin/",
+      "score": 83
+    },
+    {
+      "url": "/rumah-batam/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-batang/",
+      "score": 83
+    },
+    {
+      "url": "/rumah-batu/",
+      "score": 83
+    },
+    {
+      "url": "/rumah-bau-bau/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-bekasi/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-bengkulu/",
+      "score": 83
+    },
+    {
+      "url": "/rumah-bima/",
+      "score": 83
+    },
+    {
+      "url": "/rumah-binjai/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-bitung/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-blitar/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-blora/",
+      "score": 83
+    },
+    {
+      "url": "/rumah-bogor/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-bojonegoro/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-bontang/",
+      "score": 83
+    },
+    {
+      "url": "/rumah-boyolali/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-brebes/",
+      "score": 83
+    },
+    {
+      "url": "/rumah-bukit-tinggi/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-cilacap/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-cilegon/",
+      "score": 83
+    },
+    {
+      "url": "/rumah-cimahi/",
+      "score": 83
+    },
+    {
+      "url": "/rumah-cirebon/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-denpasar/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-depok/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-dumai/",
+      "score": 83
+    },
+    {
+      "url": "/rumah-gorontalo/",
+      "score": 83
+    },
+    {
+      "url": "/rumah-gresik/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-jakarta-barat/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-jakarta-pusat/",
+      "score": 83
+    },
+    {
+      "url": "/rumah-jakarta-selatan/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-jakarta-timur/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-jakarta-utara/",
+      "score": 83
+    },
+    {
+      "url": "/rumah-jambi/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-jayapura/",
+      "score": 83
+    },
+    {
+      "url": "/rumah-jepara/",
+      "score": 83
+    },
+    {
+      "url": "/rumah-kediri/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-kepulauan-seribu/",
+      "score": 83
+    },
+    {
+      "url": "/rumah-kudus/",
+      "score": 83
+    },
+    {
+      "url": "/rumah-kupang/",
+      "score": 83
+    },
+    {
+      "url": "/rumah-lamongan/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-langsa/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-lhokseumawe/",
+      "score": 83
+    },
+    {
+      "url": "/rumah-lubuklinggau/",
+      "score": 83
+    },
+    {
+      "url": "/rumah-lumajang/",
+      "score": 83
+    },
+    {
+      "url": "/rumah-madiun/",
+      "score": 83
+    },
+    {
+      "url": "/rumah-magelang/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-magetan/",
+      "score": 83
+    },
+    {
+      "url": "/rumah-makassar/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-malang/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-manado/",
+      "score": 83
+    },
+    {
+      "url": "/rumah-mataram/",
+      "score": 83
+    },
+    {
+      "url": "/rumah-medan/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-metro/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-mojokerto/",
+      "score": 83
+    },
+    {
+      "url": "/rumah-nganjuk/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-ngawi/",
+      "score": 83
+    },
+    {
+      "url": "/rumah-pacitan/",
+      "score": 83
+    },
+    {
+      "url": "/rumah-padang-sidempuan/",
+      "score": 83
+    },
+    {
+      "url": "/rumah-padang/",
+      "score": 83
+    },
+    {
+      "url": "/rumah-palangkaraya/",
+      "score": 83
+    },
+    {
+      "url": "/rumah-palembang/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-palopo/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-palu/",
+      "score": 83
+    },
+    {
+      "url": "/rumah-pangkalpinang/",
+      "score": 87
+    },
+    {
+      "url": "/rumah-parepare/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-pasuruan/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-pati/",
+      "score": 83
+    },
+    {
+      "url": "/rumah-pekalongan/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-pekanbaru/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-pematangsiantar/",
+      "score": 83
+    },
+    {
+      "url": "/rumah-pontianak/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-prabumulih/",
+      "score": 83
+    },
+    {
+      "url": "/rumah-probolinggo/",
+      "score": 83
+    },
+    {
+      "url": "/rumah-salatiga/",
+      "score": 83
+    },
+    {
+      "url": "/rumah-samarinda/",
+      "score": 87
+    },
+    {
+      "url": "/rumah-semarang/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-serang/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-sidoarjo/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-singkawang/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-solo/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-sorong/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-sukabumi/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-surabaya/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-surakarta/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-tangerang-selatan/",
+      "score": 83
+    },
+    {
+      "url": "/rumah-tangerang/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-tanjungbalai/",
+      "score": 83
+    },
+    {
+      "url": "/rumah-tanjungpinang/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-tarakan/",
+      "score": 83
+    },
+    {
+      "url": "/rumah-tasikmalaya/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-tebingtinggi/",
+      "score": 90
+    },
+    {
+      "url": "/rumah-tegal/",
+      "score": 83
+    },
+    {
+      "url": "/rumah-ternate/",
+      "score": 83
+    },
+    {
+      "url": "/rumah-tuban/",
+      "score": 83
+    },
+    {
+      "url": "/rumah-yogyakarta/",
+      "score": 90
+    },
+    {
+      "url": "/rumah/",
+      "score": 90
+    },
+    {
+      "url": "/tentang-kami/",
+      "score": 82
+    },
+    {
+      "url": "/terms-and-conditions/",
+      "score": 87
+    },
+    {
+      "url": "/villa/",
+      "score": 90
+    }
+  ]
+}
